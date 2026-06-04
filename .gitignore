@@ -1,0 +1,13 @@
+# Node
+node_modules
+dist
+.env
+
+# Logs
+*.log
+
+# Prisma
+backend/prisma/dev.db
+
+# Vite
+frontend/dist
